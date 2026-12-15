@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/tgvault/">
+    <Project Path="tgvault/TgVault.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/TgDrive.App/TgDrive.App.csproj" />
+    <Project Path="src/TgDrive.Core/TgDrive.Core.csproj" />
+    <Project Path="src/TgDrive.Telegram/TgDrive.Telegram.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TgDrive.Tests/TgDrive.Tests.csproj" />
+  </Folder>
+</Solution>
